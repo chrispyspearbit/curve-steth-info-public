@@ -1,0 +1,123 @@
+{
+  "address": "0x06325440D014e39736583c165C2963BA99fAf14E",
+  "code": {
+    "address": "0x06325440D014e39736583c165C2963BA99fAf14E",
+    "etherscan_code_url": "https://etherscan.io/address/0x06325440D014e39736583c165C2963BA99fAf14E#code",
+    "contract_name": "Vyper_contract",
+    "compiler_version": "vyper:0.2.8",
+    "optimization": "N/A",
+    "language": "vyper",
+    "constructor_args_hex": null
+  },
+  "creator": {
+    "address": "0x06325440D014e39736583c165C2963BA99fAf14E",
+    "etherscan_address_url": "https://etherscan.io/address/0x06325440D014e39736583c165C2963BA99fAf14E",
+    "creator_address": "0x7eeac6cddbd1d0b8af061742d41877d7f707289a",
+    "creator_label": "0x7EeAC6CD...7F707289a",
+    "creation_tx": "0x4fdd5de055a85451535ae48f21353f922554d9416903dcffd901723a64b656b3",
+    "creation_tx_label": "5 yrs 38 days ago"
+  },
+  "deploy": {
+    "creation_tx": "0x4fdd5de055a85451535ae48f21353f922554d9416903dcffd901723a64b656b3",
+    "creator_address": "0x7eeac6cddbd1d0b8af061742d41877d7f707289a",
+    "deploy_block": 11591275,
+    "deploy_timestamp": 1609806378,
+    "deploy_timestamp_utc": "2021-01-05T00:26:18+00:00"
+  },
+  "runtime_code": {
+    "size_bytes": 2356,
+    "keccak256": "0x8f6c5103f74218a1a72c5a87f82a46dd74e053f5d7a77782b72b429e8c0274da",
+    "sha256": "fa7263122aa262846575f01985326ef7a1ca319580205c0695ab5ced1b248eee"
+  },
+  "abi_summary": {
+    "present": true,
+    "functions_count": 16,
+    "events_count": 2,
+    "functions": [
+      {
+        "signature": "allowance(address,address)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "approve(address,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "balanceOf(address)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "burnFrom(address,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "decimals()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "decreaseAllowance(address,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "increaseAllowance(address,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "mint(address,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "minter()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "name()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "set_minter(address)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "set_name(string,string)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "symbol()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "totalSupply()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "transfer(address,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "transferFrom(address,address,uint256)",
+        "stateMutability": "nonpayable"
+      }
+    ],
+    "events": [
+      {
+        "signature": "Approval(address,address,uint256)",
+        "indexed": [
+          "_owner",
+          "_spender"
+        ]
+      },
+      {
+        "signature": "Transfer(address,address,uint256)",
+        "indexed": [
+          "_from",
+          "_to"
+        ]
+      }
+    ]
+  },
+  "files": {
+    "source": "contracts/lp_token/source/vyper_contract__0x06325440d014e39736583c165c2963ba99faf14e.vy",
+    "abi": "contracts/lp_token/abi/abi__0x06325440d014e39736583c165c2963ba99faf14e.json"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "address": "0xDC24316b9AE028F1497c275EB9192a3Ea0f67022",
+  "code": {
+    "address": "0xDC24316b9AE028F1497c275EB9192a3Ea0f67022",
+    "etherscan_code_url": "https://etherscan.io/address/0xDC24316b9AE028F1497c275EB9192a3Ea0f67022#code",
+    "contract_name": "Vyper_contract",
+    "compiler_version": "vyper:0.2.8",
+    "optimization": "N/A",
+    "language": "vyper",
+    "constructor_args_hex": null
+  },
+  "creator": {
+    "address": "0xDC24316b9AE028F1497c275EB9192a3Ea0f67022",
+    "etherscan_address_url": "https://etherscan.io/address/0xDC24316b9AE028F1497c275EB9192a3Ea0f67022",
+    "creator_address": "0x7eeac6cddbd1d0b8af061742d41877d7f707289a",
+    "creator_label": "0x7EeAC6CD...7F707289a",
+    "creation_tx": "0xfac67ecbd423a5b915deff06045ec9343568edaec34ae95c43d35f2c018afdaa",
+    "creation_tx_label": "5 yrs 38 days ago"
+  },
+  "deploy": {
+    "creation_tx": "0xfac67ecbd423a5b915deff06045ec9343568edaec34ae95c43d35f2c018afdaa",
+    "creator_address": "0x7eeac6cddbd1d0b8af061742d41877d7f707289a",
+    "deploy_block": 11592551,
+    "deploy_timestamp": 1609823915,
+    "deploy_timestamp_utc": "2021-01-05T05:18:35+00:00"
+  },
+  "runtime_code": {
+    "size_bytes": 15735,
+    "keccak256": "0xe2c45ce8268580c40b4c12c574f8a210375ab92998c1555451fef63630e96b35",
+    "sha256": "3a4e671f0d4c269a4d09a5ad616455d28f64fedeecc0044a44c00a5185041183"
+  },
+  "abi_summary": {
+    "present": true,
+    "functions_count": 39,
+    "events_count": 12,
+    "functions": [
+      {
+        "signature": "A()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "A_precise()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "add_liquidity(uint256[2],uint256)",
+        "stateMutability": "payable"
+      },
+      {
+        "signature": "admin_actions_deadline()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "admin_balances(uint256)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "admin_fee()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "apply_new_fee()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "apply_transfer_ownership()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "balances(uint256)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "calc_token_amount(uint256[2],bool)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "calc_withdraw_one_coin(uint256,int128)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "coins(uint256)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "commit_new_fee(uint256,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "commit_transfer_ownership(address)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "donate_admin_fees()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "exchange(int128,int128,uint256,uint256)",
+        "stateMutability": "payable"
+      },
+      {
+        "signature": "fee()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "future_A()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "future_A_time()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "future_admin_fee()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "future_fee()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "future_owner()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "get_dy(int128,int128,uint256)",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "get_virtual_price()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "initial_A()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "initial_A_time()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "kill_me()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "lp_token()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "owner()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "ramp_A(uint256,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "remove_liquidity(uint256,uint256[2])",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "remove_liquidity_imbalance(uint256[2],uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "remove_liquidity_one_coin(uint256,int128,uint256)",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "revert_new_parameters()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "revert_transfer_ownership()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "stop_ramp_A()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "transfer_ownership_deadline()",
+        "stateMutability": "view"
+      },
+      {
+        "signature": "unkill_me()",
+        "stateMutability": "nonpayable"
+      },
+      {
+        "signature": "withdraw_admin_fees()",
+        "stateMutability": "nonpayable"
+      }
+    ],
+    "events": [
+      {
+        "signature": "AddLiquidity(address,uint256[2],uint256[2],uint256,uint256)",
+        "indexed": [
+          "provider"
+        ]
+      },
+      {
+        "signature": "CommitNewAdmin(uint256,address)",
+        "indexed": [
+          "deadline",
+          "admin"
+        ]
+      },
+      {
+        "signature": "CommitNewFee(uint256,uint256,uint256)",
+        "indexed": [
+          "deadline"
+        ]
+      },
+      {
+        "signature": "NewAdmin(address)",
+        "indexed": [
+          "admin"
+        ]
+      },
+      {
+        "signature": "NewFee(uint256,uint256)",
+        "indexed": []
+      },
+      {
+        "signature": "RampA(uint256,uint256,uint256,uint256)",
+        "indexed": []
+      },
+      {
+        "signature": "RemoveLiquidity(address,uint256[2],uint256[2],uint256)",
+        "indexed": [
+          "provider"
+        ]
+      },
+      {
+        "signature": "RemoveLiquidityImbalance(address,uint256[2],uint256[2],uint256,uint256)",
+        "indexed": [
+          "provider"
+        ]
+      },
+      {
+        "signature": "RemoveLiquidityOne(address,uint256,uint256)",
+        "indexed": [
+          "provider"
+        ]
+      },
+      {
+        "signature": "StopRampA(uint256,uint256)",
+        "indexed": []
+      },
+      {
+        "signature": "TokenExchange(address,int128,uint256,int128,uint256)",
+        "indexed": [
+          "buyer"
+        ]
+      },
+      {
+        "signature": "TokenExchangeUnderlying(address,int128,uint256,int128,uint256)",
+        "indexed": [
+          "buyer"
+        ]
+      }
+    ]
+  },
+  "files": {
+    "source": "contracts/pool/source/vyper_contract__0xdc24316b9ae028f1497c275eb9192a3ea0f67022.vy",
+    "abi": "contracts/pool/abi/abi__0xdc24316b9ae028f1497c275eb9192a3ea0f67022.json"
+  }
+}

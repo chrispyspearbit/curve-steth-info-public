@@ -1,0 +1,67 @@
+[
+  {
+    "path": "README.md",
+    "bytes": 724,
+    "sha256": "4449c918397910140240a28da493f3a20d7ca71690d7ac12214aa29c0925b385"
+  },
+  {
+    "path": "contracts/gauge/abi/abi__0x182b723a58739a9c974cfdb385ceadb237453c28.json",
+    "bytes": 16045,
+    "sha256": "ed34baf259c86f845c589c6e7964fbf8f7465160e48fbe8f650a6a7eff93fe64"
+  },
+  {
+    "path": "contracts/gauge/metadata.json",
+    "bytes": 7848,
+    "sha256": "f8a139957df9fd8eca6af63ee7af9efb102b63a0b19879907b0ffb2770a7750c"
+  },
+  {
+    "path": "contracts/gauge/source/vyper_contract__0x182b723a58739a9c974cfdb385ceadb237453c28.vy",
+    "bytes": 27154,
+    "sha256": "36635dc1d101fbdcd750602d6d83e151a0670fee2929d849c2e7ed7a2987a026"
+  },
+  {
+    "path": "contracts/lp_token/abi/abi__0x06325440d014e39736583c165c2963ba99faf14e.json",
+    "bytes": 5761,
+    "sha256": "56422e7be8d031bfc152ecd40af5c52dd27fb984c97637b71811f75b727ade35"
+  },
+  {
+    "path": "contracts/lp_token/metadata.json",
+    "bytes": 3602,
+    "sha256": "542bb083b1b16dd014c6198b7fe5121c2a9b75117eec1018154fe4164c2da386"
+  },
+  {
+    "path": "contracts/lp_token/source/vyper_contract__0x06325440d014e39736583c165c2963ba99faf14e.vy",
+    "bytes": 5824,
+    "sha256": "5dc4d10ee1c97074976cddc903682796e438affe8fb82d44df9c4245d07ee91f"
+  },
+  {
+    "path": "contracts/pool/abi/abi__0xdc24316b9ae028f1497c275eb9192a3ea0f67022.json",
+    "bytes": 15459,
+    "sha256": "27b9eaaa540821d1daacf61073d0ef16bda54165f0b989b122dc527f3ee1d646"
+  },
+  {
+    "path": "contracts/pool/metadata.json",
+    "bytes": 7153,
+    "sha256": "9e000cd4b6f73df8e5986c47ca4b58caa8f2048f90b2d3cd8ac27928a44a2951"
+  },
+  {
+    "path": "contracts/pool/source/vyper_contract__0xdc24316b9ae028f1497c275eb9192a3ea0f67022.vy",
+    "bytes": 25517,
+    "sha256": "0002a7e5b3d55c559960a536692e632a1497f899cbba576ccbe61d2c4c5ca562"
+  },
+  {
+    "path": "data/FULL_INFO.json",
+    "bytes": 27646,
+    "sha256": "4ce6113cba846aa100d04c8382207e0c098448eb8ffbf92e1bad0c3804326156"
+  },
+  {
+    "path": "docs/CONTRACT_ADDRESSES.md",
+    "bytes": 757,
+    "sha256": "490876e4c2838ace1eec619e051fea5f2911a2331a64345a198d45cc65fbbca9"
+  },
+  {
+    "path": "docs/FULL_INFO.md",
+    "bytes": 5683,
+    "sha256": "dc123537bd4f80fad9766d9c11f8eb3ce7b9531e55238322e294e74293d8abde"
+  }
+]
